@@ -1,0 +1,127 @@
+[
+  {
+    "file": "poster-main.webp",
+    "what": "Cars (2006) US one-sheet — the cast down Route 66, McQueen in front (G box, June 9)",
+    "characterOwner": "Disney/Pixar",
+    "source": "https://web.archive.org/web/20250810052443id_/http://www.impawards.com/2006/posters/cars_ver2_xxlg.jpg",
+    "sourceSha256": "35bd1256d2c5776284a20f54f61d97581598800ad284a02c0a393b65493b0706",
+    "sourcePx": [
+      1519,
+      2250
+    ],
+    "licence": "owner's call — private friends-and-family site",
+    "bytes": 197406,
+    "sha256": "5b8c5ed40b8934071754103c46154dbf7984f331b1fa3993ce060bf3deb36233",
+    "px": [
+      691,
+      1024
+    ]
+  },
+  {
+    "file": "poster-teaser.webp",
+    "what": "Cars (2006) US advance teaser — \"The All-New 2006\", McQueen under a car cover",
+    "characterOwner": "Disney/Pixar",
+    "source": "https://web.archive.org/web/20060620010036id_/http://www.impawards.com/2006/posters/cars_xlg.jpg",
+    "sourceSha256": "7015ea354ee8c8cee6c37ea911904d055eab3c0142a07d5f0492e39c5a60d25b",
+    "sourcePx": [
+      1013,
+      1500
+    ],
+    "licence": "owner's call — private friends-and-family site",
+    "bytes": 32598,
+    "sha256": "f3de805da54a5395fdd4fb91576b10cdc14df1335bd677ba5751ba842bb23010",
+    "px": [
+      692,
+      1024
+    ]
+  },
+  {
+    "file": "poster-mirror.webp",
+    "what": "Cars (2006) US teaser — McQueen in a rear-view mirror",
+    "characterOwner": "Disney/Pixar",
+    "source": "https://web.archive.org/web/2015id_/http://www.impawards.com/2006/posters/cars_ver3_xlg.jpg",
+    "sourceSha256": "47d87f6726e13c3fb70be66fea6e3857296c9f9f8e35ac5811369c809c957bf4",
+    "sourcePx": [
+      1159,
+      1500
+    ],
+    "licence": "owner's call — private friends-and-family site",
+    "bytes": 58262,
+    "sha256": "fb19667ca4f7ba37a91cce3a558754b69b191c937053d64d7445c2d2cf859ece",
+    "px": [
+      791,
+      1024
+    ]
+  },
+  {
+    "file": "decal-95.webp",
+    "what": "the flame 95, as a sticker on McQueen red",
+    "characterOwner": "Disney/Pixar",
+    "source": null,
+    "sourceFile": "Relampago+McQueen/95.jpg",
+    "sourceSha256": "9e604934c7ab9dcc1d98f1f439064b4077746fafbc62226b6f4af98dac98c536",
+    "sourceNote": "a texture of the owner's own McQueen model download",
+    "licence": "owner's call — private friends-and-family site",
+    "bytes": 14910,
+    "sha256": "ede5e07f841740dfe704e031ddf5ce6097bb5a76fe91910f58e417bd20ca8f90",
+    "px": [
+      501,
+      383
+    ]
+  },
+  {
+    "file": "decal-side.webp",
+    "what": "the side livery — bolt, 95, sponsors, Rust-eze — as a sticker on McQueen red",
+    "characterOwner": "Disney/Pixar",
+    "source": null,
+    "sourceFile": "Relampago+McQueen/Lato SX.jpg",
+    "sourceSha256": "c3aa56c6e546034ae682f72612ed64d2a4f10863914e8883cbca5c0222806cc3",
+    "sourceNote": "a texture of the owner's own McQueen model download",
+    "licence": "owner's call — private friends-and-family site",
+    "bytes": 32912,
+    "sha256": "64ae4280ecdbbcae82c7507286cb4bc598b395ed2507a22a1faff1db6ef2e82c",
+    "px": [
+      720,
+      286
+    ]
+  },
+  {
+    "file": "piston-cup.glb",
+    "what": "Piston Cup Trophy by crashdebug (Thingiverse 1376748), the half mirrored into a whole",
+    "author": "crashdebug",
+    "authorLicence": "CC BY-NC-SA 3.0 (http://creativecommons.org/licenses/by-nc-sa/3.0/)",
+    "characterOwner": "Disney/Pixar",
+    "source": "https://archive.org/download/thingiverse-1376748/Piston_Cup_Trophy_1376748.zip",
+    "sourceFile": "files/PistonCup_refine_rotated.stl",
+    "sourceSha256": "415f64cfd6e3bc2d301922be9146c1b029615484c1f7466f9886fae7d169e52e",
+    "sizeM": [
+      0.202,
+      0.1548,
+      0.0919
+    ],
+    "licence": "owner's call — private friends-and-family site",
+    "bytes": 209068,
+    "sha256": "56ec663fe13486691f82be58c11fcb598aedef9ac9fc471d953395a825b67706"
+  },
+  {
+    "file": "children.glb",
+    "what": "the loft's toddler boy (2½, 34 in) and baby girl (~10 months, 27.6 in), rigged",
+    "title": "MakeHuman hm08 children",
+    "creator": "MakeHuman (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+    "year": "2020",
+    "license": "CC0-1.0",
+    "licence": "CC0 1.0 — every file \"explicitly released as CC0 in September 2020\"",
+    "source": "https://github.com/makehumancommunity/mpfb2/tree/d0a32e57a7f915cb2f2b95410e2117648c7bbb7e",
+    "sourceSha256": "fecfecc393856b1b9cd723c8d3bf737ad7b4d2b879d11beb68cf601eea512190",
+    "assets": "https://github.com/Makehuman-2/MH2_Asset_Repository_CCO/releases/download/CC0/mh_system_CC0.zip",
+    "assetsSha256": "448a2f5bde67d21ecfbafe78b87b809111105830dacaa6a3bff43d3cb395db1e",
+    "modified": "built from the data alone by scripts/build-kids.mjs (no MakeHuman code run); proxy bodies, fingers folded, clothes decimated, skin re-toned, WebP",
+    "tools": "Blender 5.2.1 LTS, gltfpack 0.24 -cc -km -vp 12 -vt 10 -vn 6, sharp 0.35.3",
+    "triangles": {
+      "toddler": 5356,
+      "baby": 4802
+    },
+    "bytes": 116960,
+    "sha256": "63e03bed9c09c46e2f2329bc461197814aa5d08b992d9d91f656fab018b7a2f2"
+  }
+]

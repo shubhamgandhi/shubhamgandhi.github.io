@@ -1,0 +1,81 @@
+{
+  "note": "Written by scripts/world/credits.mjs from world-out/manifest.json and world-src/ (hashed against their ledgers). Do not edit by hand: re-run it.",
+  "rows": [
+    {
+      "id": "osm",
+      "what": "Map data",
+      "usedFor": "roads, Pinecrest Lake and Leland Reservoir in the race-mode world",
+      "attribution": "© OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "source": "https://www.openstreetmap.org/copyright",
+      "required": true
+    },
+    {
+      "id": "terrain",
+      "what": "Elevation",
+      "usedFor": "the ground of the race-mode world and the horizon",
+      "attribution": "Esri World Elevation 3D (Terrain3D; in the US from USGS 3DEP). Sources: Vantor, Airbus DS, USGS, NGA, NASA, CGIAR, GEBCO, N Robinson, NCEAS, NLS, OS, NMA, Geodatastyrelsen and the GIS User Community",
+      "license": "Esri terms of use",
+      "licenseUrl": null,
+      "source": "https://elevation3d.arcgis.com/arcgis/rest/services/WorldElevation3D/Terrain3D/ImageServer",
+      "required": true
+    },
+    {
+      "id": "imagery",
+      "what": "Aerial imagery",
+      "usedFor": "roof colors in the neighborhood and tree density in the race-mode world, measured from it; the imagery itself is never shipped",
+      "attribution": "Esri World Imagery (round the house, Microsoft UC-G, 2010). Source: Esri, Vantor, Earthstar Geographics, IGN, and the GIS User Community",
+      "license": "Esri terms of use",
+      "licenseUrl": null,
+      "source": "https://clarity.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/MapServer",
+      "required": true
+    },
+    {
+      "id": "structures",
+      "what": "Building footprints",
+      "usedFor": "the neighboring houses",
+      "attribution": "FEMA USA Structures, footprints by ORNL (Oak Ridge National Laboratory)",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "source": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/ArcGIS/rest/services/USA_Structures_View/FeatureServer/0",
+      "required": false
+    },
+    {
+      "id": "parcels",
+      "what": "Parcels",
+      "usedFor": "which lot each neighboring house stands on",
+      "attribution": "Tuolumne County parcels",
+      "license": null,
+      "licenseUrl": null,
+      "source": "https://services3.arcgis.com/afQpMaliVrwHS7Ud/arcgis/rest/services/Parcels_WithSiteAddress/FeatureServer/2",
+      "required": true
+    }
+  ],
+  "inputs": [
+    {
+      "path": "world-src/esri/terrain3d.json",
+      "sha256": "1048b147027e66026ea4c715aa77d7dddd1d501eb86d5fa294b07548f5f3455d"
+    },
+    {
+      "path": "world-src/esri/world-imagery.json",
+      "sha256": "b322f92847a7b81a33bc624a346bd359be62ac14a9d0ab1d2616bf589b22282e"
+    },
+    {
+      "path": "world-src/hood/fema-r520-p0.geojson",
+      "sha256": "afb7510aed1585380ae4c1874222632082a70dc02a7631725c4f8482b4d3edf3"
+    },
+    {
+      "path": "world-src/hood/imagery-meta-z19.json",
+      "sha256": "c42b9c0d95e7a9578de7b2104fd02378415cabae2c5899a1a0f2350d5496b93e"
+    },
+    {
+      "path": "world-src/hood/osm-lookup.json",
+      "sha256": "12ae2f160b6a59f1c628c031db1ff4ac2d3572ecc06ea029a9ab641c1a17ca7f"
+    },
+    {
+      "path": "world-src/osm/lookup-a80e70d2.json",
+      "sha256": "d0b5fde1d546239bb2f142dd536097a74968c14bd0daa2f2ad210bad992d5ac2"
+    }
+  ]
+}

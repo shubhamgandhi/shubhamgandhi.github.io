@@ -1,0 +1,282 @@
+{
+ "version": 1,
+ "source": {
+  "film": "https://archive.org/download/cars_trilogy/Cars.ia.mp4"
+ },
+ "dialogues": [
+  {
+   "id": "gutsy",
+   "scene": "Victory Lane after the three-way tie: The King comes over to McQueen (11:38)",
+   "moments": [
+    "pass"
+   ],
+   "turns": [
+    {
+     "car": "king",
+     "clip": "gutsy",
+     "pauseS": 0
+    },
+    {
+     "car": "mcqueen",
+     "clip": "mr-king",
+     "pauseS": 0.16
+    }
+   ]
+  },
+  {
+   "id": "lug-nut",
+   "scene": "Victory Lane: The King's talk with McQueen (11:38–11:51)",
+   "moments": [
+    "idle",
+    "start"
+   ],
+   "turns": [
+    {
+     "car": "king",
+     "clip": "gutsy",
+     "pauseS": 0
+    },
+    {
+     "car": "mcqueen",
+     "clip": "mr-king",
+     "pauseS": 0.16
+    },
+    {
+     "car": "king",
+     "clip": "lug-nut",
+     "pauseS": 0.16
+    },
+    {
+     "car": "mcqueen",
+     "clip": "really",
+     "pauseS": 0.13
+    },
+    {
+     "car": "king",
+     "clip": "stupid",
+     "pauseS": 0.33
+    },
+    {
+     "car": "mcqueen",
+     "clip": "excuse-me",
+     "pauseS": 0.32
+    }
+   ]
+  },
+  {
+   "id": "good-team",
+   "scene": "Victory Lane: The King's advice on a crew and a team (11:51–12:47)",
+   "moments": [
+    "start",
+    "idle"
+   ],
+   "turns": [
+    {
+     "car": "king",
+     "clip": "one-man",
+     "pauseS": 0
+    },
+    {
+     "car": "king",
+     "clip": "crew-chief",
+     "pauseS": 0.11
+    },
+    {
+     "car": "king",
+     "clip": "good-folks",
+     "pauseS": 0.2
+    },
+    {
+     "car": "king",
+     "clip": "figure",
+     "pauseS": 1
+    },
+    {
+     "car": "mcqueen",
+     "clip": "advice",
+     "pauseS": 0.24
+    }
+   ]
+  },
+  {
+   "id": "empty-cup",
+   "scene": "The tiebreaker's finish: McQueen goes back for the wrecked King and pushes him home (1:43:07–1:43:25)",
+   "moments": [
+    "crash",
+    "idle"
+   ],
+   "turns": [
+    {
+     "car": "king",
+     "clip": "what-doing",
+     "pauseS": 0
+    },
+    {
+     "car": "mcqueen",
+     "clip": "finish-race",
+     "pauseS": 0
+    },
+    {
+     "car": "king",
+     "clip": "gave-up",
+     "pauseS": 1.5
+    },
+    {
+     "car": "mcqueen",
+     "clip": "empty-cup",
+     "pauseS": 0.42
+    }
+   ]
+  },
+  {
+   "id": "thunder",
+   "scene": "Victory Lane: Chick tries on Dinoco blue and McQueen calls him Thunder (10:36–10:48)",
+   "moments": [
+    "idle",
+    "start",
+    "pass"
+   ],
+   "turns": [
+    {
+     "car": "chick",
+     "clip": "dinoco-blue",
+     "pauseS": 0
+    },
+    {
+     "car": "mcqueen",
+     "clip": "dreams",
+     "pauseS": 1.59
+    },
+    {
+     "car": "chick",
+     "clip": "thunder",
+     "pauseS": 0.88
+    },
+    {
+     "car": "mcqueen",
+     "clip": "after-lightning",
+     "pauseS": 0
+    }
+   ]
+  },
+  {
+   "id": "california",
+   "scene": "The podium, the tiebreaker announced: first one to California (13:25–13:47)",
+   "moments": [
+    "start",
+    "pass",
+    "idle"
+   ],
+   "turns": [
+    {
+     "car": "chick",
+     "clip": "rook",
+     "pauseS": 0
+    },
+    {
+     "car": "mcqueen",
+     "clip": "see-who",
+     "pauseS": 1
+    }
+   ]
+  },
+  {
+   "id": "old-man",
+   "scene": "The tiebreaker's last lap: Chick takes The King out, and McQueen goes back for him (1:42:16–1:43:25)",
+   "moments": [
+    "crash"
+   ],
+   "turns": [
+    {
+     "car": "chick",
+     "clip": "old-man",
+     "pauseS": 0
+    },
+    {
+     "car": "king",
+     "clip": "what-doing",
+     "pauseS": 2
+    },
+    {
+     "car": "mcqueen",
+     "clip": "finish-race",
+     "pauseS": 0
+    },
+    {
+     "car": "king",
+     "clip": "gave-up",
+     "pauseS": 1.5
+    },
+    {
+     "car": "mcqueen",
+     "clip": "empty-cup",
+     "pauseS": 0.42
+    }
+   ]
+  },
+  {
+   "id": "victory-lane",
+   "scene": "Victory Lane after the three-way tie: Chick brags, McQueen calls him Thunder (10:23–10:48)",
+   "moments": [],
+   "turns": [
+    {
+     "car": "chick",
+     "clip": "nice-racing",
+     "pauseS": 0
+    },
+    {
+     "car": "chick",
+     "clip": "chick-era",
+     "pauseS": 1
+    },
+    {
+     "car": "chick",
+     "clip": "its-mine",
+     "pauseS": 0.84
+    },
+    {
+     "car": "chick",
+     "clip": "dinoco-blue",
+     "pauseS": 0.06
+    },
+    {
+     "car": "mcqueen",
+     "clip": "dreams",
+     "pauseS": 1.59
+    },
+    {
+     "car": "chick",
+     "clip": "thunder",
+     "pauseS": 0.88
+    },
+    {
+     "car": "mcqueen",
+     "clip": "after-lightning",
+     "pauseS": 0
+    }
+   ]
+  },
+  {
+   "id": "piston-cup",
+   "scene": "The podium Chick won, to a silent stadium (1:44:09–1:44:17)",
+   "moments": [],
+   "turns": [
+    {
+     "car": "chick",
+     "clip": "bring-out",
+     "pauseS": 0
+    },
+    {
+     "car": "chick",
+     "clip": "kachicka",
+     "pauseS": 0.02
+    },
+    {
+     "car": "chick",
+     "clip": "talking-about",
+     "pauseS": 0.54
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="homewhen">
+  <title>homewhen — the A-frame at Leland Meadows</title>
+  <!--
+    THE SAME MARK THE SITE WEARS: framed rounded square, the A-frame as an OUTLINE, magma on warm black.
+    This is `AFrameMark` in src/Shell.tsx, scaled from its 26.4 viewBox to 32 (x1.2121).
+
+    ⚠️ IT USED TO BE A DELIBERATELY DIFFERENT DRAWING — a filled dark silhouette on a lit orange square —
+       and the reasoning was overruled by the obvious complaint: "why do we have a different browser tab
+       icon?" The old argument was legibility, and it is not wrong: a solid silhouette holds up at 16px
+       against thirty other tabs where an outline goes to a gray smudge. It lost anyway, because a logo that
+       does not match the site's own header is not a logo. One building, one mark.
+
+    ⚠️ SO THE STROKE IS THE ONE THING THAT DIFFERS, AND IT HAS TO. The rail draws the fascia at 1.6 units in
+       a 26.4 box — 6% of the width, which on a 16px favicon is under one physical pixel and aliases to
+       gray. Scaled faithfully it would be 1.94 here; it is drawn at 3.1, about 10% of the width, the
+       thinnest that stays a line rather than a smudge. Same shape, same colors, same proportions, heavier
+       pen — because the mark is being drawn at a fifth of the size.
+
+       If the two ever have to be pixel-identical, thicken the RAIL rather than thinning this one: the rail
+       has pixels to spare and a browser tab has none.
+
+    ⚠️ AND THE GROUND STAYS OPAQUE. The rail mark sits on the page's own dark glass and can be transparent;
+       a favicon cannot, because the tab strip behind it is light in one browser theme and dark in another,
+       and a magma outline on white is a different mark from a magma outline on near-black. Warm black
+       (#0e0a07 — the page's --bg) is what the site actually is, so the plate is not an invention.
+
+    GEOMETRY, all x1.2121 from the rail mark:
+      frame    inset 1.33, 29.33 square, r 7.33    (rail 1.1 / 24.2 / 6.05)
+      walls    x 8.24 and 23.76, foot y 23.76      (rail 6.8 / 19.6)
+      eave     y 18.30                             (rail 15.1)
+      apex     16, 8.24                            (rail 13.2, 6.8)
+      fascia   y 20.12                             (rail 16.6)
+    The pitch is the rail's, ~10% narrower than the building's true 14:12 — the honest pitch reads squat at
+    this size. src/model/ holds the real geometry if it is ever needed.
+
+    ⚠️ THE FASCIA IS ONE CONTINUOUS PATH — up the left wall, over the roof, down the right. Three separate
+       paths leave two butt caps meeting at each eave and bite a wedge-shaped notch out of the corner; only
+       a stroke-linejoin fills a corner, and a join exists only WITHIN a path. Same reason the roof is a
+       single polyline: with no join at the apex the peak renders as a blob. The rail mark had to make this
+       exact fix, and it is the most likely thing to be undone by someone tidying the path.
+  -->
+  <rect width="32" height="32" rx="7" fill="#0e0a07"/>
+
+  <!-- The frame: what stops the shape reading as a letter rather than a logo. Magma at 34%, as on the rail. -->
+  <rect x="1.33" y="1.33" width="29.33" height="29.33" rx="7.33"
+        fill="none" stroke="#ff922f" stroke-width="1.1" opacity="0.34"/>
+
+  <!-- Wall, roof, wall — one path, mitred, so the eaves and the apex are joins rather than collisions. -->
+  <path d="M8.24 23.76 L8.24 18.30 L16 8.24 L23.76 18.30 L23.76 23.76"
+        fill="none" stroke="#ff922f" stroke-width="3.1" stroke-linejoin="miter"/>
+
+  <!-- The deck, a third of the way down the wall — not at the eave, where it reads as the roof's own base. -->
+  <path d="M8.24 20.12 L23.76 20.12" stroke="#ff922f" stroke-width="2.4"/>
+</svg>

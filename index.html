@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>homewhen</title>
+    <meta name="description" content="Build record and instruments for the Leland Meadows cabin — 6,400 ft, Tuolumne County" />
+    <meta name="color-scheme" content="dark" />
+    <!-- Not a public page: a private build record with people in frame. -->
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <!-- The warm black of the skin, so mobile Safari's chrome matches the page instead of flashing white. -->
+    <meta name="theme-color" content="#0e0a07" />
+
+    <!--
+      The favicon: the cabin's front elevation — a dark A-frame against the warm glow. The drawing, with
+      its geometry and the reasoning for it, lives in public/icon.svg, which is now the ONLY copy.
+
+      ⚠️ IT USED TO BE AN INLINE DATA URI, AND THAT IS WHY THE TAB ICON KEPT LOOKING STALE. Reported twice.
+         Both times the inline copy and public/icon.svg were measured and found to AGREE, so it was never
+         drift — it was the browser. Chrome and Safari keep favicons in a store keyed by URL that survives
+         an ordinary cache clear, and a data URI gives them no URL to invalidate against. There was
+         literally nothing anyone could change to force a re-read, which is the worst property a cache can
+         have: the icon was correct in the HTML and wrong on screen, with no lever in between.
+
+      ⚠️ SO THE VERSION IN THE QUERY IS THE MECHANISM, NOT DECORATION. Change the drawing, change `v`, and
+         every browser fetches it because the URL is new. Leave `v` alone and nobody re-downloads a 3.4 KB
+         file they already have.
+
+      ⚠️ AND IT IS THE FILE'S CONTENT HASH, NOT A NUMBER SOMEBODY REMEMBERS TO INCREMENT. It was `v=2`, and
+         the icon was reported stale a THIRD time — because a hand-bumped counter is only correct if whoever
+         edits the drawing also edits this line, and there is no build step to make them. The hash cannot
+         lag: test/icon.test.ts recomputes it from public/icon.svg and fails with the exact value to paste.
+
+         Note what a hard refresh does NOT fix. Chrome keeps favicons in a store separate from the HTTP
+         cache, keyed by icon URL, and neither Cmd+Shift+R nor `max-age=0, must-revalidate` (which this
+         file is served with) invalidates it. Changing the URL is the only lever from this side; the other
+         is closing every tab on the origin.
+
+      The inlining was there to save a request and to avoid a /favicon.ico 404. Neither argument survives:
+      public/icon.svg is a real file that already ships and is already fetched by the manifest and by
+      apple-touch-icon, so it cannot 404, and one cacheable 3.4 KB request is a smaller cost than an icon
+      nobody can update. One source of truth also retires the whole "keep the two in sync" problem.
+    -->
+    <link rel="icon" href="/icon.svg?v=caad9a58" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+
+    <!--
+      Drake OS / Molten calls for Chakra Petch on numbers and headers, Inter on body.
+      SELF-HOSTED (lane LOAD-QUICK-WINS, ported from Prime Radiant's LOAD-FIX-A): these are the exact latin files Google
+      Fonts served for `css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap` (the
+      link this page used to load), with Google's own @font-face descriptors copied unchanged (family, style, weight,
+      display, unicode-range), so every glyph is drawn from the same file as before. Inter is one variable file that
+      Google names for all three weights. Why: Google's stylesheet was a render-blocking request to a third origin plus
+      a second origin for the files. Only the latin subset is here; a character of another subset (latin-ext, cyrillic,
+      ...) falls back to the system font, as a blocked CDN did. The names carry the first 8 hex of each file's sha256
+      (test/fonts.test.ts checks them), so vercel.json caches /fonts/ for a year as immutable.
+      `display=swap`: text paints at once in the fallback and reflows once, instead of a FOIT. The body text is Inter,
+      so its file is preloaded; Chakra Petch's weights depend on the screen, so they load when used.
+    -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/inter-latin.c9407645.woff2" />
+    <style>
+      @font-face { font-family: 'Chakra Petch'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/chakra-petch-latin-400.e5928180.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Chakra Petch'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/chakra-petch-latin-500.adf007cd.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Chakra Petch'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/chakra-petch-latin-600.4d6d5f0b.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Chakra Petch'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/chakra-petch-latin-700.3c2433eb.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/inter-latin.c9407645.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Inter'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/inter-latin.c9407645.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+      @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/inter-latin.c9407645.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    </style>
+
+    <script type="module" crossorigin src="/assets/index-8L7mGg-i.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-Cx0BB4qO.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-3BKWdGy3.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-dom-C6PBTCug.js">
+    <link rel="modulepreload" crossorigin href="/assets/trees-BkwTQiJM.js">
+    <link rel="modulepreload" crossorigin href="/assets/surround-C9BcTWjn.js">
+    <link rel="modulepreload" crossorigin href="/assets/loadplan-DUKqhYlo.js">
+    <link rel="modulepreload" crossorigin href="/assets/rasterbudget-AaWHtJXG.js">
+    <link rel="modulepreload" crossorigin href="/assets/tablelook-BQxh86eD.js">
+    <link rel="modulepreload" crossorigin href="/assets/furniturelook-24ylYGjO.js">
+    <link rel="modulepreload" crossorigin href="/assets/edgequality-Dlhq1Pff.js">
+    <link rel="modulepreload" crossorigin href="/assets/treadbuildflag-dSnonqS3.js">
+    <link rel="modulepreload" crossorigin href="/assets/deckdoorflag-BqwDwOTk.js">
+    <link rel="modulepreload" crossorigin href="/assets/meshcut-BS30jdon.js">
+    <link rel="modulepreload" crossorigin href="/assets/frame-DU7LtrKV.js">
+    <link rel="modulepreload" crossorigin href="/assets/lampmath-CylD3US4.js">
+    <link rel="modulepreload" crossorigin href="/assets/ceilinglights-CpMZER7d.js">
+    <link rel="modulepreload" crossorigin href="/assets/seamribs-D_Ix0irU.js">
+    <link rel="modulepreload" crossorigin href="/assets/counterlook-DUXwJzWl.js">
+    <link rel="modulepreload" crossorigin href="/assets/glosspaint-wbRG-o2L.js">
+    <link rel="modulepreload" crossorigin href="/assets/doorextgeom-YU5W2jjM.js">
+    <link rel="modulepreload" crossorigin href="/assets/materialoptions-BYXnVtqb.js">
+    <link rel="modulepreload" crossorigin href="/assets/frontdoordesign-DNCnVV7O.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-Czpn1I53.js">
+    <link rel="modulepreload" crossorigin href="/assets/windowframes-DQD-foJ7.js">
+    <link rel="modulepreload" crossorigin href="/assets/orientation-BslxaI9_.js">
+    <link rel="modulepreload" crossorigin href="/assets/contactao-Sze5xeCo.js">
+    <link rel="modulepreload" crossorigin href="/assets/graphicstier-DGrVzOMi.js">
+    <link rel="modulepreload" crossorigin href="/assets/realism-BDbhSToK.js">
+    <link rel="modulepreload" crossorigin href="/assets/driveditch-7n54BbDg.js">
+    <link rel="modulepreload" crossorigin href="/assets/doors-DBFFE3X-.js">
+    <link rel="modulepreload" crossorigin href="/assets/frontdoor-C_tLRm4y.js">
+    <link rel="modulepreload" crossorigin href="/assets/panels-DfOGJkZ9.js">
+    <link rel="modulepreload" crossorigin href="/assets/snowcover-B3u5vNVE.js">
+    <link rel="modulepreload" crossorigin href="/assets/pavement-o1jF3IyF.js">
+    <link rel="modulepreload" crossorigin href="/assets/car-Blnje0M9.js">
+    <link rel="modulepreload" crossorigin href="/assets/parcels-CkYMerPE.js">
+    <link rel="modulepreload" crossorigin href="/assets/glcontexts-DtFFpmi-.js">
+    <link rel="modulepreload" crossorigin href="/assets/dayLabel-CiAusHC2.js">
+    <link rel="modulepreload" crossorigin href="/assets/ess-rack-C7EttBDG.js">
+    <link rel="modulepreload" crossorigin href="/assets/shellfix2-CQNq-iPu.js">
+    <link rel="modulepreload" crossorigin href="/assets/apron-ETR6BUxZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/PanelHead-CcZLog20.js">
+    <link rel="modulepreload" crossorigin href="/assets/upload-DhOUwC6W.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-C19rvg5u.css">
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!--
+      ⚠️ WITHOUT THIS, SCRIPTING BLOCKED MEANS A PERFECTLY BLANK PAGE. The whole site renders into #root, so
+         a visitor with JavaScript off, a strict extension, or a corporate policy got warm black and nothing
+         else — indistinguishable from the site being broken or gone, with no way to tell which.
+
+         Deliberately not a "please enable JavaScript" scold. It says what the page is, so the address is
+         confirmed as the right one, and points at the two things that need no scripting at all: the drawing
+         set is a static PDF and the writing is text. A reader who cannot run the app can still get the
+         documents.
+
+      ⚠️ THE STYLES ARE INLINE ON PURPOSE. The stylesheet is imported by main.tsx, so with scripting off it
+         never loads — a class here would resolve to nothing and this would render as unstyled black-on-white
+         at the top of a dark page.
+    -->
+    <noscript>
+      <div style="max-width:52ch;margin:12vh auto;padding:0 24px;color:#f5ede4;
+                  font:400 16px/1.7 Inter,system-ui,sans-serif">
+        <h1 style="font:600 22px/1.3 system-ui,sans-serif;margin:0 0 12px">homewhen</h1>
+        <p style="margin:0 0 16px;color:rgba(245,237,228,0.6)">
+          A public build record for an A-frame at 33998 Leland Meadow Road, Strawberry, California —
+          photographs from two cameras, the permit set, and the reasoning behind every system in it.
+        </p>
+        <p style="margin:0 0 16px;color:rgba(245,237,228,0.6)">
+          The timelapse and the 3D model need JavaScript. These do not:
+        </p>
+        <ul style="margin:0;padding-left:20px;color:rgba(245,237,228,0.6)">
+          <li><a href="/plans/permit-set.pdf" style="color:#ff922f">The permit set</a> — 23 sheets, PDF</li>
+          <li><a href="/plans/site-plan.pdf" style="color:#ff922f">The site plan</a> — PDF</li>
+        </ul>
+      </div>
+    </noscript>
+  </body>
+</html>

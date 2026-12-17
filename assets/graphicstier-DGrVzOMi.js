@@ -1,0 +1,1 @@
+var e=[`auto`,`high`,`medium`,`low`],t=`auto`;export{e as n,t};

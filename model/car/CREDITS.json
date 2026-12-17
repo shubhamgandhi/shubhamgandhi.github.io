@@ -1,0 +1,659 @@
+[
+  {
+    "file": "mcqueen.glb",
+    "character": "Lightning McQueen",
+    "characterOwner": "Disney/Pixar",
+    "title": "Mc queen car pixar Project",
+    "tool": "Blender, Rig-a-Car",
+    "creatorNote": "author not named in the download",
+    "source": null,
+    "sourceFile": "Mc queen car pixar Project.blend",
+    "sourceSha256": "f87ba55be4530c87edfc8ec7f68a93f54b4b9648db52796c0e8929d0c7424905",
+    "blender": "5.2.1 LTS",
+    "packer": "@gltf-transform/cli@4.5.0",
+    "dropped": [
+      "Ground: the studio floor",
+      "Plane.001: hidden from the project's own render",
+      "Plane.002: hidden from the project's own render",
+      "21 rig widgets (WGT-*)"
+    ],
+    "wheels": {
+      "WheelRearR": {
+        "from": "Wheel.Wheel.Bk.L",
+        "centre": [
+          -0.88591,
+          1.10825,
+          0.43998
+        ],
+        "originOffsetMm": [
+          19.7,
+          -9.7,
+          -0.1
+        ],
+        "radius": 0.44374
+      },
+      "WheelRearL": {
+        "from": "Wheel.Wheel.Bk.R",
+        "centre": [
+          0.86501,
+          1.10825,
+          0.43998
+        ],
+        "originOffsetMm": [
+          -16.1,
+          -13.7,
+          0.5
+        ],
+        "radius": 0.44374
+      },
+      "WheelFrontR": {
+        "from": "Wheel.Wheel.Ft.L",
+        "centre": [
+          -0.7853,
+          -1.50549,
+          0.44099
+        ],
+        "originOffsetMm": [
+          16.2,
+          -14.9,
+          4.9
+        ],
+        "radius": 0.44374
+      },
+      "WheelFrontL": {
+        "from": "Wheel.Wheel.Ft.R",
+        "centre": [
+          0.79815,
+          -1.50549,
+          0.44099
+        ],
+        "originOffsetMm": [
+          -14.2,
+          -16.3,
+          3.1
+        ],
+        "radius": 0.44374
+      }
+    },
+    "face": {
+      "Body": {
+        "from": "BODY.body",
+        "targetsMaxMoveMm": [
+          [
+            "Happy",
+            193.4
+          ],
+          [
+            "Sad",
+            110.5
+          ],
+          [
+            "A",
+            114.7
+          ],
+          [
+            "O",
+            191.6
+          ],
+          [
+            "M",
+            74.5
+          ]
+        ]
+      },
+      "LidUpper": {
+        "from": "Eyelashes_Up",
+        "targetsMaxMoveMm": [
+          [
+            "Angry",
+            182.5
+          ],
+          [
+            "Confusion_left",
+            175.1
+          ],
+          [
+            "Confusion_right",
+            190.7
+          ],
+          [
+            "Sad",
+            293.7
+          ],
+          [
+            "Close@0.25",
+            239.7
+          ],
+          [
+            "Close@0.5",
+            363.7
+          ],
+          [
+            "Close@0.75",
+            574.7
+          ],
+          [
+            "Close",
+            655.7
+          ]
+        ]
+      },
+      "LidLower": {
+        "from": "Eyelashes_Down",
+        "targetsMaxMoveMm": [
+          [
+            "Reaction_1",
+            224.4
+          ],
+          [
+            "Close",
+            143.9
+          ]
+        ]
+      },
+      "EyeLeft.mesh": {
+        "from": "Eye_Left",
+        "targetsMaxMoveMm": [
+          [
+            "Look x-1 y-1",
+            208.5
+          ],
+          [
+            "Look x-1 y0",
+            176
+          ],
+          [
+            "Look x-1 y+1",
+            195.5
+          ],
+          [
+            "Look x-0.5 y-1",
+            136.5
+          ],
+          [
+            "Look x-0.5 y0",
+            88.1
+          ],
+          [
+            "Look x-0.5 y+1",
+            122.8
+          ],
+          [
+            "Look x0 y-1",
+            110
+          ],
+          [
+            "Look x0 y+1",
+            73.2
+          ],
+          [
+            "Look x+0.5 y-1",
+            159
+          ],
+          [
+            "Look x+0.5 y0",
+            89
+          ],
+          [
+            "Look x+0.5 y+1",
+            108.3
+          ],
+          [
+            "Look x+1 y-1",
+            236.1
+          ],
+          [
+            "Look x+1 y0",
+            181
+          ],
+          [
+            "Look x+1 y+1",
+            181.2
+          ]
+        ]
+      },
+      "EyeRight.mesh": {
+        "from": "Eye_Right",
+        "targetsMaxMoveMm": [
+          [
+            "Look x-1 y-1",
+            226.9
+          ],
+          [
+            "Look x-1 y0",
+            175.1
+          ],
+          [
+            "Look x-1 y+1",
+            184.4
+          ],
+          [
+            "Look x-0.5 y-1",
+            152.9
+          ],
+          [
+            "Look x-0.5 y0",
+            87.8
+          ],
+          [
+            "Look x-0.5 y+1",
+            110.2
+          ],
+          [
+            "Look x0 y-1",
+            106.4
+          ],
+          [
+            "Look x0 y+1",
+            71
+          ],
+          [
+            "Look x+0.5 y-1",
+            139
+          ],
+          [
+            "Look x+0.5 y0",
+            87.8
+          ],
+          [
+            "Look x+0.5 y+1",
+            114.1
+          ],
+          [
+            "Look x+1 y-1",
+            211.2
+          ],
+          [
+            "Look x+1 y0",
+            175.3
+          ],
+          [
+            "Look x+1 y+1",
+            187.5
+          ]
+        ]
+      }
+    },
+    "liftMm": 3.26,
+    "hoodSeam": {
+      "keep": 0.5,
+      "movedVerts": 248,
+      "maxMoveMm": 29.5,
+      "widthMm": {
+        "back": {
+          "before": 46.4,
+          "after": 23.2,
+          "beforeMax": 57,
+          "afterMax": 28.5
+        },
+        "left": {
+          "before": 21.5,
+          "after": 10.8,
+          "beforeMax": 31.5,
+          "afterMax": 15.9
+        },
+        "nose": {
+          "before": 27.1,
+          "after": 13.6,
+          "beforeMax": 58.8,
+          "afterMax": 29.3
+        },
+        "right": {
+          "before": 21.7,
+          "after": 11,
+          "beforeMax": 34.6,
+          "afterMax": 17.5
+        }
+      }
+    },
+    "hoodBase": {
+      "panelTris": 2932,
+      "rimEdges": 105,
+      "loweredVerts": 15,
+      "maxDropMm": 5.34,
+      "openingMmBefore": 4.72,
+      "openingMmAfter": 0.09,
+      "shapeExtraDropMm": {
+        "Happy": 23.51,
+        "Sad": 0,
+        "A": 0,
+        "O": 0,
+        "M": 4.35
+      },
+      "shapeOpeningMmBefore": {
+        "Happy": 19.13,
+        "Sad": 0.09,
+        "A": 0.09,
+        "O": 0.09,
+        "M": 3.26
+      },
+      "turnDegSeen": 16.4
+    },
+    "hoodRimTris": 1307,
+    "steps": [
+      "dedup --materials false",
+      "prune",
+      "resize --width 2048 --height 2048",
+      "jpeg --formats png --pattern !(eyes*) --quality 80",
+      "png --pattern eyes* --quality 90 --effort 100",
+      "meshopt --level high"
+    ],
+    "before": {
+      "bytes": 23287216,
+      "triangles": 46590
+    },
+    "after": {
+      "bytes": 1061856,
+      "triangles": 46578,
+      "images": 7,
+      "materials": 16,
+      "primitives": 28,
+      "morphTargets": {
+        "Body": 5,
+        "EyeLeft.mesh": 14,
+        "EyeRight.mesh": 14,
+        "LidLower": 2,
+        "LidUpper": 8
+      }
+    },
+    "bytes": 1061856,
+    "sha256": "6ddcc6ae63ece557"
+  },
+  {
+    "file": "king.glb",
+    "character": "The King (Strip Weathers)",
+    "characterOwner": "Disney/Pixar",
+    "title": "disney-pixar-cars-the-king-strip-weathers",
+    "tool": "FBX, ripped from a Cars video game",
+    "creatorNote": "a game rip: author and license not named in the download (its node names are a Cars game's attachment points)",
+    "source": null,
+    "sourceFile": "disney-pixar-cars-the-king-strip-weathers/source/the king strip weathers.zip",
+    "sourceSha256": "387d15dc5f15239d5ce91121821530f77d8c7cb9bd034aa80a75aeb5254de2ab",
+    "blender": "5.2.1 LTS",
+    "packer": "@gltf-transform/cli@4.5.0",
+    "dropped": "13 empties of the game rig (door, nitro, roof, wing and wheel dummies)",
+    "raw": {
+      "wheelbaseM": 2.8479,
+      "lengthM": 5.5149,
+      "widthM": 2.5276,
+      "heightM": 2.3406
+    },
+    "scale": 1.034595,
+    "wheels": {
+      "WheelFrontL": {
+        "from": "wheel (wheel_lf_dummy)",
+        "centre": [
+          0.90215,
+          -1.47597,
+          0.43356
+        ],
+        "radius": 0.43356,
+        "roundness": 0.0157
+      },
+      "WheelFrontR": {
+        "from": "wheel_1 (wheel_rf_dummy)",
+        "centre": [
+          -0.92507,
+          -1.47043,
+          0.43356
+        ],
+        "radius": 0.43356,
+        "roundness": 0.0157
+      },
+      "WheelRearL": {
+        "from": "wheel_2 (wheel_lb_dummy)",
+        "centre": [
+          0.94906,
+          1.47308,
+          0.43356
+        ],
+        "radius": 0.43356,
+        "roundness": 0.0157
+      },
+      "WheelRearR": {
+        "from": "wheel_3 (wheel_rb_dummy)",
+        "centre": [
+          -0.92613,
+          1.47332,
+          0.43356
+        ],
+        "radius": 0.43356,
+        "roundness": 0.0157
+      }
+    },
+    "liftMm": 645.92,
+    "body": {
+      "min": [
+        -1.29317,
+        -2.80986,
+        0.13867
+      ],
+      "max": [
+        1.32191,
+        2.89586,
+        2.42156
+      ]
+    },
+    "face": {
+      "KingEyes": {
+        "verts": 202,
+        "maxMoveMm": 153
+      },
+      "LidUpper": {
+        "verts": 65,
+        "maxMoveMm": 192
+      },
+      "LidLower": {
+        "verts": 100,
+        "maxMoveMm": 143.5
+      },
+      "KingBody": {
+        "verts": 427,
+        "maxMoveMm": 102.1
+      }
+    },
+    "steps": [
+      "dedup --materials false",
+      "prune",
+      "resize --width 2048 --height 2048",
+      "jpeg --formats png --pattern !(Binary*) --quality 76",
+      "png --pattern Binary* --quality 90 --effort 100",
+      "meshopt --level high"
+    ],
+    "before": {
+      "bytes": 2897644,
+      "triangles": 4036
+    },
+    "after": {
+      "bytes": 294980,
+      "triangles": 4036,
+      "images": 3,
+      "materials": 4,
+      "primitives": 9,
+      "morphTargets": {
+        "KingBody": 5,
+        "KingEyes": 9,
+        "LidLower": 2,
+        "LidUpper": 8
+      }
+    },
+    "bytes": 294980,
+    "sha256": "8bfcbd4916881643"
+  },
+  {
+    "file": "chick.glb",
+    "title": "Cars 2 Game Chick Hicks",
+    "creator": "Bridget Goins",
+    "creatorUrl": "https://sketchfab.com/britttanygoins23",
+    "license": "CC-BY-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "source": "https://sketchfab.com/3d-models/cars-2-game-chick-hicks-b7505f8ef2c446cd8a9575eb4714a120",
+    "modified": "converted, rescaled, wheels split, the eyes painted on the windscreen rebuilt as moving irises and lids",
+    "character": "Chick Hicks",
+    "characterOwner": "Disney/Pixar",
+    "sourceFile": "chick-hicks/source/cars_2_game_chick_hicks.glb",
+    "sourceSha256": "170da6415ce98f4c4194d986b40a3f872c29a512fd0aefaa1ab2b4fdd3506d7b",
+    "livery": "chick-hicks/textures/chickhicks_body_d-Picsart-AiImageEnhancer.jpg, flipped",
+    "liverySha256": "85650d941ec436fe5fc9ae7f54a33d7e41731bb21cd6aa64580fe239110102e6",
+    "blender": "5.2.1 LTS",
+    "packer": "@gltf-transform/cli@4.5.0",
+    "raw": {
+      "wheelbaseM": 2.6916,
+      "lengthM": 5.0339,
+      "widthM": 2.3141,
+      "heightM": 1.5016
+    },
+    "scale": 1.020121,
+    "split": {
+      "wheelFaces": [
+        398,
+        398,
+        398,
+        398
+      ],
+      "staticFaces": 556
+    },
+    "wheels": {
+      "WheelRearL": {
+        "centre": [
+          0.83922,
+          1.37322,
+          0.39749
+        ],
+        "radius": 0.3966,
+        "roundness": 0
+      },
+      "WheelRearR": {
+        "centre": [
+          -0.83922,
+          1.37252,
+          0.39749
+        ],
+        "radius": 0.3966,
+        "roundness": 0
+      },
+      "WheelFrontL": {
+        "centre": [
+          0.80948,
+          -1.37252,
+          0.39572
+        ],
+        "radius": 0.3966,
+        "roundness": 0
+      },
+      "WheelFrontR": {
+        "centre": [
+          -0.80947,
+          -1.37322,
+          0.39572
+        ],
+        "radius": 0.3966,
+        "roundness": 0
+      }
+    },
+    "liftMm": 1.07,
+    "body": {
+      "texture": {
+        "from": "chickhicks_body_d-Picsart-AiImageEnhancer.jpg, flipped",
+        "replaced": [
+          1024,
+          1024
+        ]
+      },
+      "min": [
+        -1.18034,
+        -2.4452,
+        0.08948
+      ],
+      "max": [
+        1.18034,
+        2.68999,
+        1.53092
+      ]
+    },
+    "face": {
+      "painted": {
+        "irisesPx": {
+          "right": {
+            "x0": 155,
+            "y0": 21,
+            "x1": 227,
+            "y1": 157
+          },
+          "left": {
+            "x0": 285,
+            "y0": 21,
+            "x1": 358,
+            "y1": 171
+          }
+        },
+        "lidRows": {
+          "right": [
+            157,
+            160
+          ],
+          "left": [
+            171,
+            172
+          ]
+        }
+      },
+      "lidTexels": {
+        "green": [
+          78,
+          172,
+          0
+        ],
+        "lash": [
+          0,
+          0,
+          0
+        ]
+      },
+      "meetB": 0.0753,
+      "irisB": [
+        0.0141,
+        0.1889
+      ],
+      "parts": {
+        "ChickEyes": {
+          "verts": 202,
+          "maxMoveMm": 156.4
+        },
+        "LidUpper": {
+          "verts": 588,
+          "maxMoveMm": 250.2
+        },
+        "LidLower": {
+          "verts": 100,
+          "maxMoveMm": 112.3
+        }
+      }
+    },
+    "steps": [
+      "dedup --materials false",
+      "prune",
+      "resize --width 2048 --height 2048",
+      "jpeg --formats png --quality 76",
+      "meshopt --level high"
+    ],
+    "before": {
+      "bytes": 7922048,
+      "triangles": 7231
+    },
+    "after": {
+      "bytes": 882704,
+      "triangles": 7231,
+      "images": 4,
+      "materials": 5,
+      "primitives": 11,
+      "morphTargets": {
+        "ChickEyes": 9,
+        "LidLower": 2,
+        "LidUpper": 8
+      }
+    },
+    "bytes": 882704,
+    "sha256": "50d1ce1644a74bc7"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "homewhen",
+  "short_name": "homewhen",
+  "description": "Build record and instruments for the Leland Meadows cabin",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e0a07",
+  "theme_color": "#0e0a07",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ]
+}
