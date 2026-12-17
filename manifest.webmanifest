@@ -1,7 +1,7 @@
 {
-  "name": "homewhen",
-  "short_name": "homewhen",
-  "description": "Build record and instruments for the Leland Meadows cabin",
+  "name": "Leland Meadows cabin",
+  "short_name": "Leland Meadows",
+  "description": "3D model of the Leland Meadows cabin",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -9,11 +9,6 @@
   "theme_color": "#0e0a07",
   "orientation": "any",
   "icons": [
-    {
-      "src": "/icon.svg",
-      "type": "image/svg+xml",
-      "sizes": "any",
-      "purpose": "any"
-    }
+    { "src": "/icon.svg", "type": "image/svg+xml", "sizes": "any", "purpose": "any" }
   ]
 }

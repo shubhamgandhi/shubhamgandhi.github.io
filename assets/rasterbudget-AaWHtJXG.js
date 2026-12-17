@@ -1,1 +1,0 @@
-var e=1<<23,t=1<<20;function n(e,t,n,r,i=1048576){return!Number.isSafeInteger(e)||!Number.isSafeInteger(t)||!Number.isSafeInteger(n)||!Number.isSafeInteger(r)||t<e||r<n?!1:(t-e+1)*(r-n+1)<=i}function r(e,n,r=t){let i=e;for(let e=0;e<1100;e+=1){let e=n(i);if(Number.isFinite(e)&&e<=r)return i;if(i*=2,!Number.isFinite(i))break}return Number.MAX_VALUE}export{r as i,e as n,n as r,t};
