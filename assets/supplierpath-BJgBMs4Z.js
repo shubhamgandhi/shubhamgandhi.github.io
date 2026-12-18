@@ -1,0 +1,1 @@
+function e(e){return typeof e==`string`&&e.trim()===`1`}var t=e({BASE_URL:`/`,DEV:!1,MODE:`production`,PROD:!0,SSR:!1,VITE_SUPPLIER_ONLY:`1`}.VITE_SUPPLIER_ONLY);function n(e,n=t){return n||typeof e==`string`&&/^\/+supplier(\/|$)/.test(e)}export{n,t};
