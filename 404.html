@@ -1,7 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-hw-poster>
   <head>
     <meta charset="UTF-8" />
+    <link rel="preload" as="image" type="image/webp" href="/assets/poster-landscape-db78705d.webp" media="(orientation: landscape)" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/assets/poster-portrait-f2c3f95d.webp" media="(orientation: portrait)" fetchpriority="high" />
+    <style id="hw-poster-css">#hw-poster{position:fixed;left:0;right:0;bottom:0;top:calc(var(--sp-bar-h,52px) + env(safe-area-inset-top,0px));z-index:1;pointer-events:none;background:#0a0f16 url(/assets/poster-landscape-db78705d.webp) 50% 50% / cover no-repeat}
+@media (orientation:portrait){#hw-poster{background:#0a0f16 url(/assets/poster-portrait-f2c3f95d.webp) 50% 50% / cover no-repeat}}
+html:not([data-hw-poster]) #hw-poster{display:none}
+html[data-hw-poster] .mh-stage.mh-supplier{background:transparent}</style>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Leland Meadows cabin: 3D model</title>
     <meta name="description" content="3D model of the Leland Meadows cabin" />
@@ -26,7 +32,7 @@
       @font-face { font-family: 'Inter'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/inter-latin.c9407645.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
     </style>
 
-    <script type="module" crossorigin src="/assets/index-C0vPidGM.js"></script>
+    <script type="module" crossorigin src="/assets/index-BpKii2iy.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/trees-BkwTQiJM.js">
     <link rel="modulepreload" crossorigin href="/assets/surround-C9BcTWjn.js">
     <link rel="modulepreload" crossorigin href="/assets/loadplan-DUKqhYlo.js">
@@ -36,18 +42,70 @@
     <link rel="modulepreload" crossorigin href="/assets/frame-DU7LtrKV.js">
     <link rel="modulepreload" crossorigin href="/assets/windowfinish-Q_1l9eIP.js">
     <link rel="modulepreload" crossorigin href="/assets/supplierpath-BJgBMs4Z.js">
-    <link rel="modulepreload" crossorigin href="/assets/frontdoorgeom-DhRHiky8.js">
+    <link rel="modulepreload" crossorigin href="/assets/frontdoorgeom-BOUeboO_.js">
     <link rel="modulepreload" crossorigin href="/assets/materialoptions-BYXnVtqb.js">
-    <link rel="modulepreload" crossorigin href="/assets/frontdoordesign-DSsoyZKw.js">
-    <link rel="modulepreload" crossorigin href="/assets/frontdoor-CMy82EDM.js">
+    <link rel="modulepreload" crossorigin href="/assets/frontdoordesign-DE3yL9_P.js">
+    <link rel="modulepreload" crossorigin href="/assets/frontdoor-BhMhhNg4.js">
     <link rel="modulepreload" crossorigin href="/assets/glosspaint-CDfRRbK1.js">
     <link rel="modulepreload" crossorigin href="/assets/orientation-BslxaI9_.js">
+    <link rel="modulepreload" crossorigin href="/assets/sunstrength-BgJLMEa9.js">
     <link rel="modulepreload" crossorigin href="/assets/panels-DfOGJkZ9.js">
     <link rel="modulepreload" crossorigin href="/assets/snowcover-B3u5vNVE.js">
     <link rel="modulepreload" crossorigin href="/assets/pavement-o1jF3IyF.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BNwEJ6lM.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-B-ce06at.css">
+      <link rel="modulepreload" crossorigin href="/assets/GLTFLoader-Bo5FtzAQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/three.module-BtfkENMu.js">
+    <link rel="modulepreload" crossorigin href="/assets/SkeletonUtils-BnpLNx9t.js">
+    <link rel="modulepreload" crossorigin href="/assets/OrbitControls-C_q_PwuU.js">
+    <link rel="modulepreload" crossorigin href="/assets/SupplierRoute-CUux7S6z.js">
+    <link rel="modulepreload" crossorigin href="/assets/copytext-CFL32ihS.js">
+    <link rel="modulepreload" crossorigin href="/assets/alcovedoor-ulkgan_W.js">
+    <link rel="modulepreload" crossorigin href="/assets/doortrim-B_ZETMHH.js">
+    <link rel="modulepreload" crossorigin href="/assets/baseboard-BN9gaKFa.js">
+    <link rel="modulepreload" crossorigin href="/assets/bathplan-DE1_7nMg.js">
+    <link rel="modulepreload" crossorigin href="/assets/doorstyle-lMgSbgT-.js">
+    <link rel="modulepreload" crossorigin href="/assets/toiletgen-C44c7B7N.js">
+    <link rel="modulepreload" crossorigin href="/assets/bathplan-alt45-C5J_zjyS.js">
+    <link rel="modulepreload" crossorigin href="/assets/bathplan-alt67-3TQgTmAv.js">
+    <link rel="modulepreload" crossorigin href="/assets/l5ring-CYuDVg1w.js">
+    <link rel="modulepreload" crossorigin href="/assets/l5stairb-_3tA7Gwj.js">
+    <link rel="modulepreload" crossorigin href="/assets/bathstyle-CXEdppdF.js">
+    <link rel="modulepreload" crossorigin href="/assets/outlets-_HM_By7t.js">
+    <link rel="modulepreload" crossorigin href="/assets/condenser-uBesS-5F.js">
+    <link rel="modulepreload" crossorigin href="/assets/deckdoor-TdeKk4sB.js">
+    <link rel="modulepreload" crossorigin href="/assets/detail1b-GEgsC0f6.js">
+    <link rel="modulepreload" crossorigin href="/assets/doorext-k_lK9Nw9.js">
+    <link rel="modulepreload" crossorigin href="/assets/doorfill-8zdipyKX.js">
+    <link rel="modulepreload" crossorigin href="/assets/driveWarm-Dr-Eyr8E.js">
+    <link rel="modulepreload" crossorigin href="/assets/driveedge-CPb_tw02.js">
+    <link rel="modulepreload" crossorigin href="/assets/fixturehigh-DPpzyFeD.js">
+    <link rel="modulepreload" crossorigin href="/assets/flue-C0jiYe5v.js">
+    <link rel="modulepreload" crossorigin href="/assets/furnitureatlas-BiiypszL.js">
+    <link rel="modulepreload" crossorigin href="/assets/furnitureset-BOgvmRkD.js">
+    <link rel="modulepreload" crossorigin href="/assets/handrail-rdXxkUOf.js">
+    <link rel="modulepreload" crossorigin href="/assets/interiorlights-UiUHm12v.js">
+    <link rel="modulepreload" crossorigin href="/assets/islandseat-CPdok8DP.js">
+    <link rel="modulepreload" crossorigin href="/assets/l5variants-BeN6KOKA.js">
+    <link rel="modulepreload" crossorigin href="/assets/spiralstair-DsWixlSt.js">
+    <link rel="modulepreload" crossorigin href="/assets/meshopt_decoder.module-DXTYc6wn.js">
+    <link rel="modulepreload" crossorigin href="/assets/meter-BqAJRljN.js">
+    <link rel="modulepreload" crossorigin href="/assets/openings-CFZE3bhQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/panelpaint-DWQ0wxMo.js">
+    <link rel="modulepreload" crossorigin href="/assets/peopleRig-BaA6gtuO.js">
+    <link rel="modulepreload" crossorigin href="/assets/refitRig-BUKQi3Mx.js">
+    <link rel="modulepreload" crossorigin href="/assets/roomlights-BLxigbxq.js">
+    <link rel="modulepreload" crossorigin href="/assets/roundstargets-651-wy1n.js">
+    <link rel="modulepreload" crossorigin href="/assets/shadesRig-BMYYTrEC.js">
+    <link rel="modulepreload" crossorigin href="/assets/shadowGateRig-mkX81TXa.js">
+    <link rel="modulepreload" crossorigin href="/assets/sidedoor-Mq4rSws2.js">
+    <link rel="modulepreload" crossorigin href="/assets/smoothtwin-CrK5JG4F.js">
+    <link rel="modulepreload" crossorigin href="/assets/toekick-C7bUx6Ry.js">
+    <link rel="modulepreload" crossorigin href="/assets/warmCache-2V0B8wsu.js">
+    <link rel="modulepreload" crossorigin href="/assets/windowPools-C5PCmD6x.js">
+    <link rel="modulepreload" crossorigin href="/assets/wintrim-BLbl6xp0.js">
   </head>
   <body>
+    <div id="hw-poster" aria-hidden="true"></div>
     <div id="root"></div>
 
     <noscript><div style="max-width:52ch;margin:12vh auto;padding:0 24px;color:#f5ede4;font:400 16px/1.7 system-ui,sans-serif"><p>The 3D model needs JavaScript. Please turn it on and reload this page.</p><p>三维模型需要启用 JavaScript，请开启后刷新本页面。</p></div></noscript>
